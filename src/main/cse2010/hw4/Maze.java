@@ -30,7 +30,7 @@ public class Maze {
 		numRows = maze.length;
 		numCols = maze[0].length;
 
-		visited = new boolean[numRows][numRows];
+		visited = new boolean[numRows][numCols];
 		for (int i = 0; i < numRows; i++) {
 			Arrays.fill(visited[i], false);
 		}
